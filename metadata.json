@@ -1,0 +1,7 @@
+{
+  "name": "KanbanAI",
+  "description": "An intelligent, AI-powered Kanban board for modern teams. Features real-time task management and deep AI insights powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
